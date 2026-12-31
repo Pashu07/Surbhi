@@ -154,9 +154,9 @@ body {
 
     -webkit-overflow-scrolling: touch;
 
-    position: relative;
+    position: absolute;
     z-index: 2;
-    display: block;
+    display: table-footer-group;
 }
 
 /* Chrome, Safari and iOS Safari */
