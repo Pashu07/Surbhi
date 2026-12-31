@@ -1,0 +1,96 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap" rel="stylesheet">
+  <title>Greeting Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body style="transition: background-color 2s ease;">
+  <!-- <h2>Click this card</h2> -->
+  <div class="body">
+    <div class="birthdayCard" id="birthdayCard" onclick="event.stopPropagation();">
+      <div class="cardFront">
+      <h4 id='title' class='happy'>HAPPY ANNIVERSARY</h4>        <!-- <h3 class="happy">HAPPY BIRTH 🎂</h3> -->
+        <div class="balloons">
+          <div class="balloonOne"></div>
+          <div class="balloonTwo"></div>
+          <div class="balloonThree"></div>
+          <div class="balloonFour"></div>
+        </div>
+        
+      </div>
+      <div class="cardInside">
+        <!-- <h3 class="back">HAPPY BIRTHDAY 🎂</h3> -->
+         <div class="only-text" id="only-text">
+            <h4 id='title' class='back'>HAPPY ANNIVERSARY</h4>
+            <p id='title'>To my favourite person, ❤️
+</p><p id='desc'>One year of us, and somehow, you still give me butterflies like it’s day one. 🥹❤️
+
+<br>I don’t know what the future holds, but I know one thing for sure — I want you in every chapter of it. Through the silly fights, endless laughter, random conversations, little arguments and beautiful memories, I would still choose you, every single time.
+
+<br>Thank you for being my happiness, my comfort and my favourite part of every day. I may not always find the perfect words to express how much you mean to me, but I hope you never doubt how special you are to me.
+
+One year down, forever to go.
+
+<br>Happy 1st Anniversary, my love. I love you, Surbhi (Kagdi)❤️🧿
+              </p>
+            <p id='name' class='name'><a id="new_btn" class="flicker-btn">Suprise</a></p> 
+         </div>
+     
+      
+        <div class="background-video-container">
+          <video id="backgroundVideo">
+            <source src="Whats.MP4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <!-- <footer>Create Your Card <a href="http://wishcard.free.nf"> Click here...</a> -->
+    <script>
+      var card = document.getElementById('birthdayCard');
+      card.addEventListener('click',() =>{
+        card.classList.add("active");
+        // alert('hey kaam ker aapna');
+      });
+
+      document.getElementById("new_btn").setAttribute('onclick','playbtn()');
+      
+      function playbtn(){
+        document.getElementById('only-text').style.display='none';
+        var xyz = document.getElementById('backgroundVideo');
+        xyz.play();
+        xyz.muted = false;
+
+      }
+
+      const colors = [
+        "#FF5733", "#33FF57", "#3357FF", "#FF33A1", "#FF8F33", 
+        "#33FFD6", "#C133FF", "#FFC733", "#338BFF", "#9DFF33",
+        "#FF336F", "#33FFB8"
+      ];
+      
+      let colorIndex = 0;
+      
+      // Function to change the background color
+      function changeBackgroundColor() {
+        document.body.style.backgroundColor = colors[colorIndex];
+        colorIndex = (colorIndex + 1) % colors.length; // Cycle through the colors
+      }
+      
+      // Set the background color to change every 2 seconds
+      setInterval(changeBackgroundColor, 2000);
+
+    </script>
+</body>
+
+</html>
