@@ -145,18 +145,15 @@ body {
    #desc {
     font-size: medium;
     height: 199px;
-    max-height: 199px;
-    /* width: 100%; */
-    box-sizing: border-box;
-
-    overflow-y: scroll;
+    overflow-y: auto;
     overflow-x: hidden;
 
+    /* iOS Safari smooth scrolling */
     -webkit-overflow-scrolling: touch;
 
-    position: absolute;
-    z-index: 2;
-    display: table-footer-group;
+    /* Hide scrollbar */
+    -ms-overflow-style: none;
+    scrollbar-width: none;
 }
 
 /* Chrome, Safari and iOS Safari */
