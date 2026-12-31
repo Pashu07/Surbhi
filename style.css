@@ -146,12 +146,13 @@ body {
     font-size: medium;
     height: 199px;
     max-height: 199px;
+    /* width: 100%; */
+    box-sizing: border-box;
 
     overflow-y: scroll;
     overflow-x: hidden;
 
     -webkit-overflow-scrolling: touch;
-    overscroll-behavior: contain;
 
     position: relative;
     z-index: 2;
