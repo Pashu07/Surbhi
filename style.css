@@ -142,18 +142,25 @@ body {
     color: #000;
    }
    
-   #desc{
-       /* border: 2px solid #ef476f; */
-       font-size: medium;
-       height: 199px;
-       overflow-y: scroll;
-       -ms-overflow-style: none;  /* IE and Edge */
-       scrollbar-width: none; 
-   }
-   
-   #desc::-webkit-scrollbar {
-       display: none;
-   }
+   #desc {
+    font-size: medium;
+    height: 199px;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    /* iOS Safari smooth scrolling */
+    -webkit-overflow-scrolling: touch;
+
+    /* Hide scrollbar */
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Chrome, Safari and iOS Safari */
+#desc::-webkit-scrollbar {
+    display: none;
+    width: 0;
+}
    
    .name {
     position: absolute;
